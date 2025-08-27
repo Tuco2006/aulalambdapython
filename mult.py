@@ -1,0 +1,1 @@
+multiplicacao = lambda x, y: x * y
